@@ -1,0 +1,73 @@
+@import url('https://fonts.googleapis.com/css2?family=ADLaM+Display&family=Tektur:wght@400..900&display=swap');
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    flex-direction: column;
+    font-family: poppins;
+}
+
+button{
+    background-color: transparent;
+    padding: 5px 8px;
+    font-size: 16px;
+    text-align: center;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-family: "Tektur", sans-serif;
+    border: 1px solid white;
+    transition: all ease .3s;
+    margin: 10px;
+    color: white;
+}
+
+button:hover{
+    background-color: white;
+    color: black;
+}
+
+button:active{
+    transform: scale(1.1);
+}
+
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    background-color: #032B43;
+    border-radius: 10px;
+    color: white;
+    gap: 20px;
+    padding: 20px 40px;
+    max-width: 550px;
+    width: 100%;
+}
+
+.group{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 20px;
+
+}
+
+.container .group h2{
+    font-size: 30px;
+}
+
+.container .group .score{
+    background-color: black;
+    font-size: 50px;
+    padding: 20px 80px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    font-family: "ADLaM Display", system-ui;
+    text-align: center;
+    /* max-width: 180px;
+    width: 90%; */
+}
